@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>FocusTube</title>
+
+    <link
+        rel="stylesheet"
+        href="popup.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <h1>FocusTube</h1>
+
+        <p class="subtitle">
+            YouTube Focus Engine
+        </p>
+
+
+        <h2>
+            What are you here for?
+        </h2>
+
+
+        <div class="modes">
+
+            <button
+                class="mode-button"
+                data-mode="learning"
+            >
+                📚 Learning
+            </button>
+
+
+            <button
+                class="mode-button"
+                data-mode="listening"
+            >
+                🎧 Listening
+            </button>
+
+
+            <button
+                class="mode-button"
+                data-mode="entertainment"
+            >
+                🎬 Entertainment
+            </button>
+
+
+            <button
+                class="mode-button"
+                data-mode="specific"
+            >
+                🎯 Specific Video
+            </button>
+
+        </div>
+
+
+        <h2 id="current-mode">
+            📚 Learning
+        </h2>
+
+
+        <div id="settings">
+
+
+            <label>
+
+                <span>
+                    Hide Shorts
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideShorts"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Hide Home Feed
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideHome"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Hide Recommendations
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideRecommendations"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Hide Sidebar
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideSidebar"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Hide Trending
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideTrending"
+                >
+
+            </label>
+
+
+            <label>
+
+                <!-- <span> -->
+                    Hide Explore
+                <!-- </span> -->
+
+                <input
+                    type="checkbox"
+                    data-setting="hideExplore"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Hide End Screen
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideEndScreen"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Hide Comments
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="hideComments"
+                >
+
+            </label>
+
+
+            <label>
+
+                <span>
+                    Disable Autoplay
+                </span>
+
+                <input
+                    type="checkbox"
+                    data-setting="disableAutoplay"
+                >
+
+            </label>
+
+
+        </div>
+
+    </div>
+
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
